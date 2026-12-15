@@ -2,7 +2,7 @@
 
 Automated detection of white blood cells, red blood cells and platelets in blood smear microscopy images with YOLO11l.
 
-![Validation predictions](runs/detect/train2/val_batch0_pred.jpg)
+![CBC detection](runs/detect/cbc.png)
 
 ## Overview
 
